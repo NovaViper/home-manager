@@ -3700,7 +3700,7 @@ boolean</p>
 See <a class="link" href="https://github.com/pimalaya/himalaya/blob/master/config.sample.toml"  target="_top">https://github.com/pimalaya/himalaya/blob/master/config.sample.toml</a> for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -4229,7 +4229,7 @@ for the account.</p><p>See the <a class="link" href="https://github.com/gauteh/l
 for documentation of settings not explicitly covered by this module.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-JSON value</p>
+open submodule of (JSON value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -5396,7 +5396,7 @@ for the account.</p><p>See the <a class="link" href="https://github.com/elizagam
 for documentation of settings not explicitly covered by this module.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -5561,7 +5561,7 @@ values of these files; please see
 for more details.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -11620,7 +11620,7 @@ attribute set of section of an INI file (attrs of INI atom (null, bool, int, flo
 <p>The global options in <code class="literal">config</code> file in ini format.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -11657,7 +11657,7 @@ attribute set of section of an INI file (attrs of INI atom (null, bool, int, flo
 <p>The input method configure in <code class="literal">profile</code> file in ini format.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -11991,7 +11991,7 @@ boolean</p>
 <p>Define a launchd job. See <span class="citerefentry"><span class="refentrytitle">launchd.plist</span>(5)</span> for details.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of anything</p>
+open submodule of attribute set of anything</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -14127,8 +14127,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -14959,7 +14959,7 @@ The value declared here will be translated directly to the key-value pairs Nix e
 verbatim to the resulting config file.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (Nix config atom (null, bool, int, float, str, path or package) or list of (Nix config atom (null, bool, int, float, str, path or package)))</p>
+open submodule of attribute set of (Nix config atom (null, bool, int, float, str, path or package) or list of (Nix config atom (null, bool, int, float, str, path or package)))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -16079,7 +16079,7 @@ boolean</p>
 for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -17405,6 +17405,299 @@ null or string</p>
 <tr><td>
 <code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/alacritty.nix" target="_top">
 &lt;home-manager/modules/programs/alacritty.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.algia.enable"></a><a class="term" href="options.xhtml#opt-programs.algia.enable"><code class="option">programs.algia.enable</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable algia.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">true</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/algia.nix" target="_top">
+&lt;home-manager/modules/programs/algia.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.algia.package"></a><a class="term" href="options.xhtml#opt-programs.algia.package"><code class="option">programs.algia.package</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>The algia package to use.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+null or package</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">pkgs.algia</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/algia.nix" target="_top">
+&lt;home-manager/modules/programs/algia.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.algia.settings"></a><a class="term" href="options.xhtml#opt-programs.algia.settings"><code class="option">programs.algia.settings</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Configuration settings for algia. All the available options can be found here:
+<a class="link" href="https://github.com/mattn/algia?tab=readme-ov-file#configuration"  target="_top">https://github.com/mattn/algia?tab=readme-ov-file#configuration</a></p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+JSON value</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">{ }</code></p>
+
+<p><span class="emphasis"><em>Example:</em></span></p><pre><code class="programlisting">{
+  privatekey = &quot;nsecXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX&quot;;
+  relays = {
+    &quot;wss =//relay-jp.nostr.wirednet.jp&quot; = {
+      read = true;
+      search = false;
+      write = true;
+    };
+  };
+}
+</code></pre>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/algia.nix" target="_top">
+&lt;home-manager/modules/programs/algia.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.enable"></a><a class="term" href="options.xhtml#opt-programs.aliae.enable"><code class="option">programs.aliae.enable</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable aliae.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">true</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.enableBashIntegration"></a><a class="term" href="options.xhtml#opt-programs.aliae.enableBashIntegration"><code class="option">programs.aliae.enableBashIntegration</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable Bash integration.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<a class="xref" href="options.xhtml#opt-home.shell.enableBashIntegration"  ><code class="option">home.shell.enableBashIntegration</code></a></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.enableFishIntegration"></a><a class="term" href="options.xhtml#opt-programs.aliae.enableFishIntegration"><code class="option">programs.aliae.enableFishIntegration</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable Fish integration.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<a class="xref" href="options.xhtml#opt-home.shell.enableFishIntegration"  ><code class="option">home.shell.enableFishIntegration</code></a></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.enableNushellIntegration"></a><a class="term" href="options.xhtml#opt-programs.aliae.enableNushellIntegration"><code class="option">programs.aliae.enableNushellIntegration</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable Nushell integration.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<a class="xref" href="options.xhtml#opt-home.shell.enableNushellIntegration"  ><code class="option">home.shell.enableNushellIntegration</code></a></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.enableZshIntegration"></a><a class="term" href="options.xhtml#opt-programs.aliae.enableZshIntegration"><code class="option">programs.aliae.enableZshIntegration</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Whether to enable Zsh integration.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+boolean</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<a class="xref" href="options.xhtml#opt-home.shell.enableZshIntegration"  ><code class="option">home.shell.enableZshIntegration</code></a></p>
+
+<p><span class="emphasis"><em>Example:</em></span>
+<code class="literal">false</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.package"></a><a class="term" href="options.xhtml#opt-programs.aliae.package"><code class="option">programs.aliae.package</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>The aliae package to use.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+null or package</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">pkgs.aliae</code></p>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
+</a></code>
+</td></tr>
+</table>
+</dd>
+<dt>
+ <span class="term">
+ <a id="opt-programs.aliae.settings"></a><a class="term" href="options.xhtml#opt-programs.aliae.settings"><code class="option">programs.aliae.settings</code>
+  </a>
+ </span>
+</dt>
+<dd>
+<p>Configuration settings for aliae. All the available options can be found here:
+<a class="link" href="https://aliae.dev/docs/setup/configuration#example"  target="_top">https://aliae.dev/docs/setup/configuration#example</a>.</p>
+
+<p><span class="emphasis"><em>Type:</em></span>
+YAML 1.1 value</p>
+
+<p><span class="emphasis"><em>Default:</em></span>
+<code class="literal">{ }</code></p>
+
+<p><span class="emphasis"><em>Example:</em></span></p><pre><code class="programlisting">{
+  alias = [
+    {
+      name = &quot;a&quot;;
+      value = &quot;aliae&quot;;
+    }
+    {
+      name = &quot;hello-world&quot;;
+      type = &quot;function&quot;;
+      value = &quot;echo \&quot;hello world\&quot;&quot;;
+    }
+  ];
+  env = [
+    {
+      name = &quot;EDITOR&quot;;
+      value = &quot;code-insiders --wait&quot;;
+    }
+  ];
+}
+</code></pre>
+
+<p><span class="emphasis"><em>Declared by:</em></span></p>
+<table border="0" summary="Simple list" class="simplelist">
+<tr><td>
+<code class="filename"><a class="filename"  href="https://github.com/nix-community/home-manager/blob/master/modules/programs/aliae.nix" target="_top">
+&lt;home-manager/modules/programs/aliae.nix&gt;
 </a></code>
 </td></tr>
 </table>
@@ -21071,7 +21364,7 @@ the IAM credentials from your favorite password manager during runtime,
 or use AWS IAM Identity Center to get short-term credentials.</p><p>See <a class="link" href="https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-authentication.html"  target="_top">https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-authentication.html</a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -21103,7 +21396,7 @@ attribute set of section of an INI file (attrs of INI atom (null, bool, int, flo
 <p>Configuration written to <code class="filename">$HOME/.aws/config</code>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -23050,7 +23343,7 @@ null or package</p>
 <p>List of boxxy rules</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-list of (YAML 1.1 value)</p>
+list of (open submodule of (YAML 1.1 value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">[ ]</code></p>
@@ -23452,7 +23745,7 @@ package</p>
 <p>Verbatim config entries</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-JSON value</p>
+open submodule of (JSON value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -25638,7 +25931,7 @@ null or package</p>
 See <a class="link" href="https://pimalaya.org/comodoro/cli/configuration/"  target="_top">https://pimalaya.org/comodoro/cli/configuration/</a> for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -26054,7 +26347,7 @@ package</p>
 <p>The settings to set for desktoppr.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of anything</p>
+open submodule of attribute set of anything</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -29097,8 +29390,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -29865,8 +30158,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -31420,8 +31713,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -32188,8 +32481,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -33534,7 +33827,7 @@ You may use subdirectories to create namespaced commands, such as <code class="l
 See https://github.com/google-gemini/gemini-cli/blob/main/docs/cli/commands.md#custom-commands for more information.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (string)</p>
+attribute set of (open submodule of string)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -33846,7 +34139,7 @@ YAML 1.1 value</p>
 <p>Configuration written to <code class="filename">$XDG_CONFIG_HOME/gh/config.yml</code>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -37196,7 +37489,7 @@ attribute set of absolute path</p>
 can be found running ‘go env’.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of string</p>
+open submodule of attribute set of string</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -37938,7 +38231,7 @@ null or strings concatenated with “\n”</p>
 home directory.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (string, package, bool, int or float)</p>
+open submodule of attribute set of (string, package, bool, int or float)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -39518,7 +39811,7 @@ null or package</p>
 See <a class="link" href="https://github.com/pimalaya/himalaya/blob/master/config.sample.toml"  target="_top">https://github.com/pimalaya/himalaya/blob/master/config.sample.toml</a> for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -45773,7 +46066,7 @@ package</p>
 for more information.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of attribute set of (boolean or string or list of string)</p>
+open submodule of attribute set of attribute set of (boolean or string or list of string)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -48482,8 +48775,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -49250,8 +49543,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -50090,7 +50383,7 @@ submodule</p>
 For references, you must look for the file of said runner on lutris’ source code.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -50141,7 +50434,7 @@ Reference for system options:
 https://github.com/lutris/lutris/blob/master/lutris/sysoptions.py#L78</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -51254,7 +51547,7 @@ list of string</p>
 <p>Meli Configuration</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -57571,7 +57864,7 @@ and relative paths are relative to
 or <code class="filename">${config.xdg.configHome}/nvchecker/</code> (otherwise).</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span></p><pre><code class="programlisting">__config__ = {
   oldver = &quot;old_ver.json&quot;;
@@ -57617,7 +57910,7 @@ and relative paths are relative to
 or <code class="filename">${config.xdg.configHome}/nvchecker/</code> (otherwise).</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span></p><pre><code class="programlisting">{
   oldver = &quot;old_ver.json&quot;;
@@ -59950,7 +60243,7 @@ Configuration written to <code class="filename">$XDG_CONFIG_HOME/openstack/cloud
 See <a class="link" href="https://docs.openstack.org/python-openstackclient/latest/configuration/index.html#clouds-yaml"  target="_top">https://docs.openstack.org/python-openstackclient/latest/configuration/index.html#clouds-yaml</a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -59989,7 +60282,7 @@ YAML 1.1 value</p>
 See <a class="link" href="https://docs.openstack.org/python-openstackclient/latest/configuration/index.html#clouds-public-yaml"  target="_top">https://docs.openstack.org/python-openstackclient/latest/configuration/index.html#clouds-public-yaml</a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -61191,7 +61484,7 @@ management solution for providing
 <code class="literal">programs.pianobar.settings.password_command</code> value.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (atom (null, bool, int, float or string))</p>
+open submodule of attribute set of (atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -64164,7 +64457,7 @@ package</p>
 managed by Home Manager.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-null or (JSON value)</p>
+null or (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">null</code></p>
@@ -67151,7 +67444,7 @@ package</p>
 <span class="citerefentry"><span class="refentrytitle">senpai</span>(5)</span>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of anything</p>
+open submodule of attribute set of anything</p>
 
 <p><span class="emphasis"><em>Example:</em></span></p><pre><code class="programlisting">{
   address = &quot;libera.chat:6697&quot;;
@@ -67438,7 +67731,7 @@ boolean</p>
 <p>Configuration for sesh, written to <code class="literal">~/.config/sesh/sesh.toml</code>.</p><p>See the <a class="link" href="https://github.com/joshmedeski/sesh#configuration"  target="_top">sesh documentation</a> for available options.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-TOML value</p>
+open submodule of (TOML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -72735,7 +73028,7 @@ package</p>
 See <a class="link" href="https://tealdeer-rs.github.io/tealdeer/config.html"  target="_top">https://tealdeer-rs.github.io/tealdeer/config.html</a> for more information.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-null or (TOML value)</p>
+null or (open submodule of (TOML value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">null</code></p>
@@ -74954,8 +75247,8 @@ list of (maintainer)</p>
 <p><span class="emphasis"><em>Declared by:</em></span></p>
 <table border="0" summary="Simple list" class="simplelist">
 <tr><td>
-<code class="filename"><a class="filename"  href="file:///nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix" target="_top">
-/nix/store/bq58vq5mcb420z7a34snpzd70zg9690k-source/modules/generic/meta-maintainers.nix
+<code class="filename"><a class="filename"  href="file:///nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix" target="_top">
+/nix/store/wn6ap1w62ipzd0qr3kskc9dmf9b6y8y8-source/modules/generic/meta-maintainers.nix
 </a></code>
 </td></tr>
 </table>
@@ -79645,7 +79938,7 @@ package</p>
 for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-(list of (JSON value)) or attribute set of (JSON value)</p>
+(list of (open submodule of (JSON value))) or attribute set of (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">[ ]</code></p>
@@ -80428,7 +80721,7 @@ null or package</p>
 for supported values.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-list of (JSON value)</p>
+list of (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">[ ]</code></p>
@@ -89604,7 +89897,7 @@ attribute set of (absolute path or strings concatenated with “\n”)</p>
 <a class="link" href="https://darkman.whynothugo.nl/#CONFIGURATION"  target="_top">https://darkman.whynothugo.nl/#CONFIGURATION</a> for details.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-YAML 1.1 value</p>
+open submodule of (YAML 1.1 value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -90093,7 +90386,7 @@ string</p>
 <p>Configuration written to <code class="filename">$XDG_CONFIG_HOME/dunst/dunstrc</code>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of attribute set of (string or boolean or signed integer or list of string)</p>
+open submodule of attribute set of attribute set of (string or boolean or signed integer or list of string)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -91683,7 +91976,7 @@ Available options for Gammastep described in
 <span class="citerefentry"><span class="refentrytitle">gammastep</span>(1)</span>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -95997,7 +96290,7 @@ Null values are ignored.
 All other values are rendered as options with an argument.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (null or boolean or string or signed integer or absolute path)</p>
+open submodule of attribute set of (null or boolean or string or signed integer or absolute path)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -104483,7 +104776,7 @@ Available options for Redshift described in
 <span class="citerefentry"><span class="refentrytitle">redshift</span>(1)</span>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -108014,7 +108307,7 @@ are slight differences. For example, this XML:</p><pre><code class="programlisti
 </code></pre>
 
 <p><span class="emphasis"><em>Type:</em></span>
-JSON value</p>
+open submodule of (JSON value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -108050,7 +108343,7 @@ will be reverted on restart if <a class="link" href="options.xhtml#opt-services.
 is enabled.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (JSON value)</p>
+attribute set of (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -108156,7 +108449,7 @@ will be reverted on restart if <a class="link" href="options.xhtml#opt-services.
 is enabled.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (JSON value)</p>
+attribute set of (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -108245,7 +108538,7 @@ be defined in the <a class="link" href="options.xhtml#opt-services.syncthing.set
 are device names or device configurations.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-list of (string or (JSON value))</p>
+list of (string or (open submodule of (JSON value)))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">[ ]</code></p>
@@ -108370,7 +108663,7 @@ There are 4 different types of versioning with different parameters.
 See <a class="link" href="https://docs.syncthing.net/users/versioning.html"  target="_top">https://docs.syncthing.net/users/versioning.html</a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-null or (JSON value)</p>
+null or (open submodule of (JSON value))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">null</code></p>
@@ -108453,7 +108746,7 @@ one of “external”, “simple”, “staggered”, “trashcan”</p>
 <p>The options element contains all other global configuration options</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-JSON value</p>
+open submodule of (JSON value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -111140,7 +111433,7 @@ boolean</p>
 <p>See CONFIGURATION section in <span class="citerefentry"><span class="refentrytitle">wayvnc</span>(1)</span>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (atom (null, bool, int, float or string))</p>
+open submodule of attribute set of (atom (null, bool, int, float or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -113454,7 +113747,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.automount.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.automount</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd automount unit configuration)</p>
+attribute set of (open submodule of systemd automount unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -113552,7 +113845,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.mount.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.mount</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd mount unit configuration)</p>
+attribute set of (open submodule of systemd mount unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -113650,7 +113943,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.path.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.path</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd path unit configuration)</p>
+attribute set of (open submodule of systemd path unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -113748,7 +114041,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.service.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.service</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd service unit configuration)</p>
+attribute set of (open submodule of systemd service unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114041,7 +114334,7 @@ attribute set of (signed integer or string)</p>
 available options.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string) or a list of them for duplicate keys)</p>
+open submodule of attribute set of section of an INI file (attrs of INI atom (null, bool, int, float or string) or a list of them for duplicate keys)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114134,7 +114427,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.slice.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.slice</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd slice unit configuration)</p>
+attribute set of (open submodule of systemd slice unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114232,7 +114525,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.socket.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.socket</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd socket unit configuration)</p>
+attribute set of (open submodule of systemd socket unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114385,7 +114678,7 @@ by systemd. More details can be found in
 <span class="citerefentry"><span class="refentrytitle">systemd.target</span>(5)</span>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd target unit configuration)</p>
+attribute set of (open submodule of systemd target unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114483,7 +114776,7 @@ by systemd. More details can be found in
 <a class="link" href="https://www.freedesktop.org/software/systemd/man/systemd.timer.html" target="_top"><span class="citerefentry"><span class="refentrytitle">systemd.timer</span>(5)</span></a>.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (systemd timer unit configuration)</p>
+attribute set of (open submodule of systemd timer unit configuration)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114612,7 +114905,7 @@ the preferences will only be applied to the currently logged-in host. This
 distinction is important for networked accounts.</p><p>Values set to <code class="literal">null</code> are ignored.</p><div class="warning"><h3 class="title">Warning</h3><p>Some settings might require a re-login to take effect.</p></div>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of attribute set of anything</p>
+open submodule of attribute set of attribute set of anything</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -114672,7 +114965,7 @@ ignored.</p><div class="warning"><h3 class="title">Warning</h3><p>Some settings 
 <code class="option">targets.darwin.currentHostDefaults</code>.</p></div>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of attribute set of anything</p>
+open submodule of attribute set of attribute set of anything</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -117417,7 +117710,7 @@ Use “@attributes” for attributes.
 See <a class="link" href="https://labwc.github.io/labwc-config.5.html"  target="_top">https://labwc.github.io/labwc-config.5.html</a> for configuration.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-XML value</p>
+open submodule of (XML value)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -120990,7 +121283,7 @@ list of package</p>
 <p>Wayfire configuration written in Nix.</p><p>See <a class="link" href="https://github.com/WayfireWM/wayfire/wiki/Configuration"  target="_top">https://github.com/WayfireWM/wayfire/wiki/Configuration</a></p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of attribute set of (string or absolute path or boolean or signed integer or floating point number)</p>
+open submodule of attribute set of attribute set of (string or absolute path or boolean or signed integer or floating point number)</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
@@ -124469,7 +124762,7 @@ attribute set of list of string</p>
 <p>Rule configuration. The keys of the attribute set are the targets of the rules.</p>
 
 <p><span class="emphasis"><em>Type:</em></span>
-attribute set of (attribute set of (boolean or signed integer or floating point number or string))</p>
+attribute set of (open submodule of attribute set of (boolean or signed integer or floating point number or string))</p>
 
 <p><span class="emphasis"><em>Default:</em></span>
 <code class="literal">{ }</code></p>
